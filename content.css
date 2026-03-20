@@ -1,0 +1,122 @@
+/* --- Floating Control Panel --- */
+#tweet-collector-container {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #1d9bf0;
+  padding: 8px 14px;
+  border-radius: 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  user-select: none;
+}
+
+#tweet-collector-start,
+#tweet-collector-stop {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 16px;
+  transition: background 0.15s;
+}
+
+#tweet-collector-start:hover,
+#tweet-collector-stop:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+#tweet-collector-counter {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+/* --- Modal Overlay --- */
+#tweet-collector-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  background: rgba(0, 0, 0, 0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+#tweet-collector-overlay.visible {
+  display: flex;
+}
+
+#tweet-collector-modal {
+  background: #15202b;
+  color: #e7e9ea;
+  border-radius: 16px;
+  padding: 24px;
+  width: 560px;
+  max-width: 90vw;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+#tweet-collector-modal h2 {
+  margin: 0 0 16px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+#tweet-collector-textarea {
+  flex: 1;
+  min-height: 240px;
+  max-height: 50vh;
+  background: #192734;
+  color: #e7e9ea;
+  border: 1px solid #38444d;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 13px;
+  font-family: "SF Mono", "Fira Code", "Consolas", monospace;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+#tweet-collector-btn-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.tweet-collector-modal-btn {
+  background: #1d9bf0;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.tweet-collector-modal-btn:hover {
+  background: #1a8cd8;
+}
+
+.tweet-collector-close-btn {
+  background: #38444d;
+}
+
+.tweet-collector-close-btn:hover {
+  background: #4a5568;
+}

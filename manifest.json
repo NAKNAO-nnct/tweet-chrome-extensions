@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Tweet URL Collector",
+  "version": "1.0.0",
+  "description": "画面に表示されているツイートのURLを収集するChrome拡張",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ],
+  "icons": {}
+}
